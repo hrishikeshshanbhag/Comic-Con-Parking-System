@@ -152,6 +152,8 @@ reserved_spot_type.id < spot.reserved_spot_id
 
 </pre>
 
+img src="./car-parking-er-diagram.png" alt="er diagram">
+
 ## 👨‍💻 Author
 
 Hrishikesh Shanbhag
